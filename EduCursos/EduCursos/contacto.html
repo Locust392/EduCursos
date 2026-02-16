@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EduCursos - Contacto</title>
+
+  <!-- Bootstrap LOCAL -->
+  <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+
+  <div class="container my-4">
+
+    <!-- HEADER RESPONSIVO -->
+    <div class="d-flex flex-column flex-md-row justify-content-between align-items-start align-items-md-center gap-3 mb-4">
+      
+      <h1 class="m-0">Formulario de Contacto</h1>
+
+      <div class="d-flex flex-wrap gap-2 w-100 w-md-auto">
+        <a href="index.html" class="btn btn-secondary btn-lg btn-cta">
+          Volver al Catálogo
+        </a>
+        <a href="mis_cursos.html" class="btn btn-info btn-lg btn-cta">
+          Mis Cursos
+        </a>
+        <a href="inscripciones.html" class="btn btn-success btn-lg btn-cta">
+          Inscríbete Ahora
+        </a>
+      </div>
+
+    </div>
+
+    <!-- FORMULARIO -->
+    <div class="row justify-content-center">
+      <div class="col-12 col-md-10 col-lg-8">
+
+        <div class="card shadow-lg">
+          <div class="card-body p-4">
+
+            <p class="text-muted mb-4">
+              ¿Tienes alguna pregunta o necesitas más información sobre nuestros cursos?
+              Completa el formulario y nos pondremos en contacto contigo lo antes posible.
+            </p>
+
+            <form id="contactForm" novalidate>
+
+              <!-- Nombre -->
+              <div class="mb-3">
+                <label for="nombre" class="form-label fw-bold">
+                  Nombre <span class="text-danger">*</span>
+                </label>
+                <input
+                  type="text"
+                  class="form-control form-control-lg"
+                  id="nombre"
+                  name="nombre"
+                  placeholder="Ingresa tu nombre completo"
+                  pattern="[A-Za-zÀ-ÿ\s]+"
+                  title="Solo se permiten letras y espacios"
+                  required
+                />
+                <div class="invalid-feedback">
+                  Por favor ingresa tu nombre (solo letras).
+                </div>
+              </div>
+
+              <!-- Email -->
+              <div class="mb-3">
+                <label for="email" class="form-label fw-bold">
+                  Email <span class="text-danger">*</span>
+                </label>
+                <input
+                  type="email"
+                  class="form-control form-control-lg"
+                  id="email"
+                  name="email"
+                  placeholder="tu@email.com"
+                  required
+                />
+                <div class="invalid-feedback">
+                  Por favor ingresa un email válido.
+                </div>
+              </div>
+
+              <!-- Mensaje -->
+              <div class="mb-4">
+                <label for="mensaje" class="form-label fw-bold">
+                  Mensaje <span class="text-danger">*</span>
+                </label>
+                <textarea
+                  class="form-control form-control-lg"
+                  id="mensaje"
+                  name="mensaje"
+                  rows="5"
+                  placeholder="Escribe tu mensaje aquí..."
+                  required
+                ></textarea>
+                <div class="invalid-feedback">
+                  Por favor escribe tu mensaje.
+                </div>
+              </div>
+
+              <!-- Botón -->
+              <div class="d-grid">
+                <button type="submit" class="btn btn-primary btn-lg">
+                  Enviar Mensaje
+                </button>
+              </div>
+
+            </form>
+
+          </div>
+        </div>
+
+        <!-- INFORMACIÓN DE CONTACTO -->
+        <div class="card mt-4 shadow">
+          <div class="card-body">
+            <h5 class="card-title">Información de Contacto</h5>
+            <p class="mb-2">
+              <strong>Email:</strong> info@educursos.com
+            </p>
+            <p class="mb-2">
+              <strong>Teléfono:</strong> +52 (222) 123-4567
+            </p>
+            <p class="mb-0">
+              <strong>Horario de atención:</strong>
+              Lunes a Viernes, 9:00 AM - 6:00 PM
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Bootstrap JS LOCAL -->
+  <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="js/contacto.js"></script>
+
+</body>
+</html>

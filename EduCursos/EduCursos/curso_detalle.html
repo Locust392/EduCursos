@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EduCursos - Detalle</title>
+
+  <!-- Bootstrap LOCAL -->
+  <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+
+  <div class="container my-4">
+
+    <!-- HEADER / BOTONES -->
+    <div class="d-flex flex-column flex-md-row justify-content-between align-items-start align-items-md-center gap-3 mb-4">
+      <a href="index.html" class="btn btn-outline-secondary btn-cta">Volver al catálogo</a>
+      <div class="d-flex flex-wrap gap-2">
+        <a href="mis_cursos.html" class="btn btn-info btn-cta">Mis Cursos</a>
+        <a href="inscripciones.html" class="btn btn-success btn-cta">Inscríbete Ahora</a>
+        <a href="contacto.html" class="btn btn-warning btn-cta">Contacto</a>
+      </div>
+    </div>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <div class="row g-4 align-items-stretch">
+
+      <!-- Imagen -->
+      <div class="col-12 col-md-5">
+        <div class="card shadow h-100">
+          <img id="courseImg" 
+               src="img/html.jpg" 
+               class="card-img-top img-fluid img-course"
+               alt="Curso" />
+        </div>
+      </div>
+
+      <!-- Información -->
+      <div class="col-12 col-md-7">
+        <div class="card shadow h-100">
+          <div class="card-body d-flex flex-column">
+
+            <h2 id="courseTitle" class="mb-3">Título del curso</h2>
+
+            <p id="courseDesc" class="text-muted">
+              Aquí se mostrará la descripción del curso seleccionado.
+            </p>
+
+            <ul class="list-group mb-3">
+              <li class="list-group-item"><b>Duración:</b> <span id="courseDur">-</span></li>
+              <li class="list-group-item"><b>Modalidad:</b> <span id="courseMod">-</span></li>
+              <li class="list-group-item"><b>Nivel:</b> <span id="courseLvl">-</span></li>
+              <li class="list-group-item"><b>Requisitos:</b> <span id="courseReq">-</span></li>
+            </ul>
+
+            <!-- Wishlist -->
+            <div class="mt-auto">
+              <div class="d-grid gap-2">
+                <button id="btnWishlist" class="btn btn-success btn-lg">
+                  Agregar a Wishlist
+                </button>
+
+                <div id="msg" class="small mt-1"></div>
+                <div id="wishlistPreview" class="mt-2"></div>
+
+                <div class="alert alert-info mt-2 small">
+                  Para poder inscribirte a este curso, primero debes agregarlo a tu Wishlist.
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- BOTÓN INSCRIBIRSE -->
+    <div class="row">
+      <div class="col-12">
+        <div class="d-grid mt-4">
+          <a href="inscripciones.html" class="btn btn-success btn-lg btn-inscribirme">
+            Inscribirme a este curso
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ACORDEÓN -->
+    <div class="mt-5">
+      <h3 class="mb-3">Programa del Curso</h3>
+
+      <div class="accordion" id="programAccordion">
+
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingDemo1">
+            <button class="accordion-button"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseDemo1">
+              Módulo 1 (Ejemplo)
+            </button>
+          </h2>
+          <div id="collapseDemo1"
+               class="accordion-collapse collapse show"
+               data-bs-parent="#programAccordion">
+            <div class="accordion-body">
+              Aquí se mostrará el contenido del Módulo 1 del curso seleccionado.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingDemo2">
+            <button class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseDemo2">
+              Módulo 2 (Ejemplo)
+            </button>
+          </h2>
+          <div id="collapseDemo2"
+               class="accordion-collapse collapse"
+               data-bs-parent="#programAccordion">
+            <div class="accordion-body">
+              Aquí se mostrará el contenido del Módulo 2 del curso seleccionado.
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+  <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="js/curso_detalle.js"></script>
+
+</body>
+</html>

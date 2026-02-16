@@ -1,0 +1,225 @@
+/* =========================
+   AJUSTES GLOBALES
+========================= */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f4f6f9;
+  margin: 0;
+  padding: 0;
+}
+
+img,
+video,
+canvas {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.container {
+  width: 100%;
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+p, li {
+  word-wrap: break-word;
+}
+
+/* =========================
+   BOTONES FILTRO
+========================= */
+
+.filter-btn {
+  font-weight: bold;
+  border: none;
+  transition: 0.3s;
+}
+
+.btn-all {
+  background-color: gray;
+  color: white;
+}
+
+.btn-html {
+  background-color: #e34c26;
+  color: white;
+}
+
+.btn-css {
+  background-color: #264de4;
+  color: white;
+}
+
+.btn-js {
+  background-color: #f0db4f;
+  color: black;
+}
+
+.btn-ux {
+  background-color: #9c27b0;
+  color: white;
+}
+
+.filter-btn:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+.filter-btn.active {
+  outline: 2px solid rgba(0, 0, 0, 0.15);
+  box-shadow: 0 0 0 0.2rem rgba(0, 0, 0, 0.08);
+}
+
+/* =========================
+   CARDS
+========================= */
+
+.card {
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+.card-img-top {
+  height: 200px;
+  object-fit: cover;
+}
+
+.card-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-body .btn {
+  margin-top: auto;
+}
+
+/* =========================
+   BOTONES GENERALES
+========================= */
+
+.btn-cta {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.btn-cta:hover {
+  transform: scale(1.08);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.btn-inscribirme {
+  font-weight: bold;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.btn-inscribirme:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* =========================
+   DETALLE CURSO
+========================= */
+
+#courseDesc {
+  line-height: 1.6;
+}
+
+/* =========================
+   MIS CURSOS - TABLA Y GRÁFICO
+========================= */
+
+.canvas-container {
+  padding: 10px;
+}
+
+#graficoInscripciones {
+  max-width: 100%;
+  height: auto;
+}
+
+/* =========================
+   INSCRIPCIONES
+========================= */
+
+.bg-inscripciones {
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  min-height: 100vh;
+}
+
+.card-form {
+  border-radius: 15px;
+  background: white;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+/* Tablets y móviles */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 1.5rem;
+  }
+  
+  .card-img-top {
+    height: 170px;
+  }
+
+  .table {
+    font-size: 0.85rem;
+  }
+  
+  .btn-sm {
+    font-size: 0.8rem;
+  }
+}
+
+/* Solo móviles */
+@media (max-width: 576px) {
+  h1 {
+    font-size: 1.3rem;
+  }
+  
+  .card-img-top {
+    height: 150px;
+  }
+
+  /* Tabla más pequeña */
+  .table {
+    font-size: 0.75rem;
+  }
+  
+  .table th,
+  .table td {
+    padding: 0.4rem;
+  }
+  
+  .btn-sm {
+    font-size: 0.7rem;
+  }
+  
+  .badge {
+    font-size: 0.7rem;
+  }
+  
+  /* Gráfico responsive */
+  #graficoInscripciones {
+    max-width: 100%;
+  }
+  
+  /* Badge de total */
+  #totalInscritos {
+    font-size: 0.85rem !important;
+  }
+}

@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EduCursos - Catálogo</title>
+
+  <!-- Bootstrap LOCAL -->
+  <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+   <div class="container my-4">
+
+    <!-- HEADER RESPONSIVO -->
+    <div class="d-flex flex-column flex-md-row justify-content-between align-items-start align-items-md-center gap-3 mb-4">
+      <h1 class="m-0">Catálogo de Microcursos</h1>
+      <div class="d-flex flex-wrap gap-2">
+        <a href="mis_cursos.html" class="btn btn-info btn-lg btn-cta">Mis Cursos</a>
+        <a href="inscripciones.html" class="btn btn-success btn-lg btn-cta">Inscríbete Ahora</a>
+        <a href="contacto.html" class="btn btn-warning btn-lg btn-cta">Contacto</a>
+      </div>
+    </div>
+
+    <!-- BUSCADOR + FILTROS -->
+    <div class="row align-items-start g-2 mb-3">
+      <div class="col-12 col-md-6">
+        <input type="text" id="searchInput" class="form-control" placeholder="Buscar curso..." />
+      </div>
+
+      <div class="col-12 col-md-6">
+        <div class="d-flex flex-wrap gap-2 justify-content-center justify-content-md-end" id="filtersBar">
+         
+          <button class="btn filter-btn btn-all active" data-filter="all" type="button">Todos</button>
+          <button class="btn filter-btn btn-html" data-filter="html" type="button">HTML</button>
+          <button class="btn filter-btn btn-css" data-filter="css" type="button">CSS</button>
+          <button class="btn filter-btn btn-js" data-filter="js" type="button">JS</button>
+          <button class="btn filter-btn btn-ux" data-filter="ux" type="button">UX</button>
+
+        </div>
+      </div>
+    </div>
+
+
+    <!-- CONTENEDOR DE CURSOS -->
+    <div class="row" id="coursesContainer">
+      <!-- 1 -->
+      <div class="col-12 col-sm-6 col-lg-4 mb-4 course-card" data-category="html">
+        <div class="card h-100 shadow">
+          <img src="img/html.jpg" class="card-img-top img-fluid" alt="HTML" />
+          <div class="card-body">
+            <h5 class="card-title">HTML desde Cero</h5>
+            <p class="card-text">
+              Duración: 4 semanas <br />
+              Modalidad: Online <br />
+              Nivel: Básico
+            </p>
+            <a class="btn btn-primary w-100" href="curso_detalle.html?id=html-cero">Ver detalle</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2 -->
+      <div class="col-12 col-sm-6 col-lg-4 mb-4 course-card" data-category="css">
+        <div class="card h-100 shadow">
+          <img src="img/css.jpg" class="card-img-top img-fluid" alt="CSS" />
+          <div class="card-body">
+            <h5 class="card-title">CSS Profesional</h5>
+            <p class="card-text">
+              Duración: 6 semanas <br />
+              Modalidad: Presencial <br />
+              Nivel: Intermedio
+            </p>
+            <a class="btn btn-primary w-100" href="curso_detalle.html?id=css-pro">Ver detalle</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3 -->
+      <div class="col-12 col-sm-6 col-lg-4 mb-4 course-card" data-category="js">
+        <div class="card h-100 shadow">
+          <img src="img/js.jpg" class="card-img-top img-fluid" alt="JS" />
+          <div class="card-body">
+            <h5 class="card-title">JavaScript Básico</h5>
+            <p class="card-text">
+              Duración: 5 semanas <br />
+              Modalidad: Online <br />
+              Nivel: Básico
+            </p>
+            <a class="btn btn-primary w-100" href="curso_detalle.html?id=js-basico">Ver detalle</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4 -->
+      <div class="col-12 col-sm-6 col-lg-4 mb-4 course-card" data-category="ux">
+        <div class="card h-100 shadow">
+          <img src="img/ux.jpg" class="card-img-top img-fluid" alt="UX" />
+          <div class="card-body">
+            <h5 class="card-title">UX Fundamentals</h5>
+            <p class="card-text">
+              Duración: 3 semanas <br />
+              Modalidad: Presencial <br />
+              Nivel: Básico
+            </p>
+            <a class="btn btn-primary w-100" href="curso_detalle.html?id=ux-fund">Ver detalle</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5 -->
+      <div class="col-12 col-sm-6 col-lg-4 mb-4 course-card" data-category="css">
+        <div class="card h-100 shadow">
+          <img src="img/responsive.jpg" class="card-img-top img-fluid" alt="Responsive" />
+          <div class="card-body">
+            <h5 class="card-title">Responsive Design</h5>
+            <p class="card-text">
+              Duración: 4 semanas <br />
+              Modalidad: Online <br />
+              Nivel: Intermedio
+            </p>
+            <a class="btn btn-primary w-100" href="curso_detalle.html?id=responsive-design">Ver detalle</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 6 -->
+      <div class="col-12 col-sm-6 col-lg-4 mb-4 course-card" data-category="js">
+        <div class="card h-100 shadow">
+          <img src="img/js-advanced.jpg" class="card-img-top img-fluid" alt="JS Avanzado" />
+          <div class="card-body">
+            <h5 class="card-title">JavaScript Avanzado</h5>
+            <p class="card-text">
+              Duración: 8 semanas <br />
+              Modalidad: Presencial <br />
+              Nivel: Avanzado
+            </p>
+            <a class="btn btn-primary w-100" href="curso_detalle.html?id=js-advanced">Ver detalle</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 7 -->
+      <div class="col-12 col-sm-6 col-lg-4 mb-4 course-card" data-category="html">
+        <div class="card h-100 shadow">
+          <img src="img/maquetacion.jpg" class="card-img-top img-fluid" alt="Maquetación" />
+          <div class="card-body">
+            <h5 class="card-title">Maquetación Web Moderna</h5>
+            <p class="card-text">
+              Duración: 5 semanas <br />
+              Modalidad: Online <br />
+              Nivel: Intermedio
+            </p>
+            <a class="btn btn-primary w-100" href="curso_detalle.html?id=maquetacion-web">Ver detalle</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 8 -->
+      <div class="col-12 col-sm-6 col-lg-4 mb-4 course-card" data-category="ux">
+        <div class="card h-100 shadow">
+          <img src="img/ux-intermedio.jpg" class="card-img-top img-fluid" alt="UX Intermedio" />
+          <div class="card-body">
+            <h5 class="card-title">Diseño UX Intermedio</h5>
+            <p class="card-text">
+              Duración: 6 semanas <br />
+              Modalidad: Online <br />
+              Nivel: Intermedio
+            </p>
+            <a class="btn btn-primary w-100" href="curso_detalle.html?id=ux-intermedio">Ver detalle</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 9 -->
+      <div class="col-12 col-sm-6 col-lg-4 mb-4 course-card" data-category="css">
+        <div class="card h-100 shadow">
+          <img src="img/animaciones.jpg" class="card-img-top img-fluid" alt="Animaciones CSS" />
+          <div class="card-body">
+            <h5 class="card-title">Animaciones con CSS</h5>
+            <p class="card-text">
+              Duración: 3 semanas <br />
+              Modalidad: Presencial <br />
+              Nivel: Avanzado
+            </p>
+            <a class="btn btn-primary w-100" href="curso_detalle.html?id=animaciones-css">Ver detalle</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 10 -->
+      <div class="col-12 col-sm-6 col-lg-4 mb-4 course-card" data-category="js">
+        <div class="card h-100 shadow">
+          <img src="img/dom.jpg" class="card-img-top img-fluid" alt="DOM" />
+          <div class="card-body">
+            <h5 class="card-title">Manipulación del DOM</h5>
+            <p class="card-text">
+              Duración: 4 semanas <br />
+              Modalidad: Online <br />
+              Nivel: Intermedio
+            </p>
+            <a class="btn btn-primary w-100" href="curso_detalle.html?id=dom">Ver detalle</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS LOCAL -->
+  <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
